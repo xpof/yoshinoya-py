@@ -29,7 +29,6 @@
 pip install requests zxing-cpp pillow
 ```
 
-## 使い方
 
 ## 使い方
 
