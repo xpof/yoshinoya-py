@@ -44,8 +44,8 @@ from main import (
 
 # セッション開始 (auth_token / api_token は自動生成・自動取得)
 api = YoshinoyaAPI.new_session(
-    uuid="your_android_id",
-    ad_uid="your_advertising_id",
+    uuid="aa626eab661e0840",
+    ad_uid="0af6d163-ae61-4338-99e5-3a66854cf47e",
 )
 print("auth_token:", api.auth_token)
 print("api_token:", api.api_token)
