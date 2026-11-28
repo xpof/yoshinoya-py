@@ -1,3 +1,7 @@
+
+# [+] -> Api Docs https://github.com/xpof/yoshinoya-py/blob/main/yoshinoya_api_docs.md
+# [+] -> 配布しているid https://github.com/xpof/yoshinoya-py/blob/main/id.json
+---
 # yoshinoya-api
 
 > Unofficial Python wrapper for the Yoshinoya official app API.
