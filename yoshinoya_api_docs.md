@@ -17,13 +17,13 @@
 
 - 端末固有の `Settings.System.ANDROID_ID` に相当する値。
 - アプリの `AccountManager` は `SharedPreferences("account")` に `"uuid"` キーで保存する。
-- **この値をリポジトリにコミットしないこと。**
+- [ここ](https://github.com/xpof/yoshinoya-py/blob/main/id.json)で取得が可能
 
 ### 2.2 ad_uid (Advertising ID)
 
 - Google Advertising ID (`AdvertisingIdClient.getAdvertisingInfo().getId()`) に相当する値。
 - 端末ごとに異なり、ユーザーがリセット可能。
-- **この値をリポジトリにコミットしないこと。**
+
 
 ### 2.3 auth_token
 
@@ -35,7 +35,7 @@
 
 - `GET /api/account` のレスポンスに含まれる `api_token` フィールドから取得する。
 - 形式は `<uuid>_9700052` のような文字列。
-- **この値をリポジトリにコミットしないこと。**
+
 
 ### 2.5 セッションクッキー
 
@@ -75,6 +75,5 @@
 - 取得したデータの再配布・販売
 - 高頻度アクセスによるサーバー負荷
 - ステージング環境へのアクセス
-- 認証情報の公開リポジトリへのコミット
 - 本ライブラリを用いた営利目的のサービス提供
 
